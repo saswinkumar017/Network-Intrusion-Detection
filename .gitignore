@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+LEARNING_GUIDE.md
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project
+dataset/*.csv
+model/*.pkl
+model/*.joblib
+output/plots/*
+output/reports/*
+
+# OS
+.DS_Store
+Thumbs.db
