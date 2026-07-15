@@ -3,7 +3,11 @@
 A production-quality machine learning project that detects malicious network traffic using classical ML algorithms. Built as part of the **CodTech IT Solutions** internship program.
 
 ---
+<p align="center">
+  <strong>Intern ID:</strong> CITS5452
+</p>
 
+---
 ## Project Overview
 
 This system analyzes network connection features and classifies traffic as **Normal** or **Attack** (with optional multiclass support for DoS, Probe, R2L, and U2R attack categories). It uses a **Random Forest** classifier trained on benchmark intrusion detection datasets.
